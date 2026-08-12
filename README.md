@@ -48,6 +48,7 @@ Unlike other lists, this one is **opinionated** — every entry is categorized b
 | [BabyAGI](https://github.com/yoheinakajima/babyagi) | 22k+ | Python | Task-driven autonomous agent. Simple but influential. | ⚠️ Archived |
 | [Camel](https://github.com/camel-ai/camel) | 17k+ | Python | Communicative agents for multi-agent cooperation. | ✅ Active |
 | [Agency Swarm](https://github.com/VRSEN/agency-swarm) | 4k+ | Python | Agent communication framework using OpenAI Assistants API. | ✅ Active |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | 1.1k+ | TypeScript | Desktop workspace for coordinating coding agents in parallel or sequence. | ✅ Active |
 
 ## Coding Agents
 
