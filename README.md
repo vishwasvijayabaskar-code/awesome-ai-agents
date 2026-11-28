@@ -121,6 +121,7 @@ Unlike other lists, this one is **opinionated** — every entry is categorized b
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | 9k+ | Python | ML/LLM observability and evaluation. | ✅ Active |
 | [Ragas](https://github.com/explodinggradients/ragas) | 14k+ | Python | RAG evaluation framework. | ✅ Active |
 | [DeepEval](https://github.com/confident-ai/deepeval) | 15k+ | Python | Unit testing for LLMs. Pytest-like interface. | ✅ Active |
+| [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 763 | JavaScript | Skill kit that plans coding-agent work first, then verifies it with tests and formal checks. | ✅ Active |
 
 ## Deployment & Infrastructure
 
