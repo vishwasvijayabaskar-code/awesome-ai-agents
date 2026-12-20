@@ -109,6 +109,7 @@ Unlike other lists, this one is **opinionated** — every entry is categorized b
 | [Zep](https://github.com/getzep/zep) | 4k+ | Go | Long-term memory for AI assistants and agents. | ✅ Active |
 | [Chroma](https://github.com/chroma-core/chroma) | 28k+ | Python | AI-native embedding database. Most popular for RAG. | ✅ Active |
 | [Qdrant](https://github.com/qdrant/qdrant) | 31k+ | Rust | High-performance vector database for AI. | ✅ Active |
+| [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Evaluation & Testing
 
